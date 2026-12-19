@@ -13,3 +13,7 @@
 .cv-package-foot p{max-width:720px}
 .cv-final>p strong{color:var(--ink)}
 @media(max-width:760px){.cv-price-anchor{max-width:none}.cv-plan-guarantee{padding:17px}.cv-package-foot p{max-width:none}}
+
+/* Direct email option below the primary booking CTA */
+.cv-email-link{display:block;width:max-content;max-width:100%;margin-top:14px;color:#62675b;font-size:13px;text-decoration:none;border-bottom:1px solid #b7bbaa;padding-bottom:5px}
+.cv-email-link:hover{color:#171a16;border-color:#171a16}
