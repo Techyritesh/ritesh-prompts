@@ -51,3 +51,21 @@
  .cv-service-price{gap:16px}
  .cv-service-price-compare{width:100%}
 }
+
+/* Keep the itemized value stack directly above the homepage price comparison */
+.cv-price-panel .cv-value-stack{background:transparent;border:0;padding:0;margin:0 0 17px}
+.cv-price-panel .cv-value-stack-title{color:#59634e;margin-bottom:10px}
+.cv-price-panel .cv-value-rows{border-top:1px solid #c2cbb8}
+.cv-price-panel .cv-value-row{font-size:11px;padding:7px 0;gap:10px}
+.cv-price-panel .cv-value-row b{font-size:13px}
+.cv-price-panel .cv-value-row small{font-size:10px}
+.cv-price-panel .cv-value-total{padding-top:12px}
+.cv-price-panel .cv-value-total span{font-size:11px}
+.cv-price-panel .cv-value-total strong{font-size:31px}
+.cv-price-panel .cv-value-footnote{font-size:10px;margin-top:5px}
+.cv-price-panel .cv-price-compare{padding-top:14px;border-top:1px solid #c2cbb8}
+.cv-service-payment-note{font:10px var(--mono);color:#777b70}
+@media(max-width:760px){
+ .cv-price-panel .cv-value-row{font-size:12px}
+ .cv-price-panel .cv-value-total strong{font-size:34px}
+}
