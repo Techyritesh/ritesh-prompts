@@ -17,3 +17,37 @@
 /* Direct email option below the primary booking CTA */
 .cv-email-link{display:block;width:max-content;max-width:100%;margin-top:14px;color:#62675b;font-size:13px;text-decoration:none;border-bottom:1px solid #b7bbaa;padding-bottom:5px}
 .cv-email-link:hover{color:#171a16;border-color:#171a16}
+
+/* Itemized value stack: transparent one-off rates and bundled sprint price */
+.cv-value-stack{background:#e6eadf;border:1px solid #d0d7c5;padding:23px 28px;margin:0 0 18px}
+.cv-value-stack-title{font:10px var(--mono);letter-spacing:.1em;color:#69745d;margin-bottom:13px}
+.cv-value-rows{border-top:1px solid #c7cfbd}
+.cv-value-row{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:9px 0;border-bottom:1px solid #c7cfbd;font-size:13px;color:#535b4c}
+.cv-value-row b{font:600 14px var(--display);color:#20251d;white-space:nowrap}
+.cv-value-row small{font-size:11px;color:#828879}
+.cv-value-total{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:17px}
+.cv-value-total span{font-size:13px;color:#59614f}
+.cv-value-total strong{font:700 36px var(--display);letter-spacing:-.06em;color:#1e241b}
+.cv-value-footnote{margin:8px 0 0;font-size:11px;line-height:1.6;color:#77806c}
+.cv-price-compare{display:grid;gap:7px;margin-top:16px}
+.cv-price-compare>div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cv-price-compare span{font-size:12px;color:#74796e}
+.cv-price-compare b{font-size:13px;color:#596b35}
+.cv-price-compare>div:first-child b{font:600 20px var(--display);text-decoration:line-through;color:#818778}
+.cv-price-compare .cv-price-your{padding:11px 12px;background:#d8fb5a;margin:3px -12px 0}
+.cv-price-compare .cv-price-your span{font-weight:600;color:#252b1d}
+.cv-price-compare .cv-price-your strong{font:700 37px var(--display);letter-spacing:-.06em;color:#171a16}
+.cv-price-saving{font:600 12px var(--mono);color:#53682a;justify-content:flex-end!important}
+.cv-service-price{align-items:center}
+.cv-service-price-compare{display:flex;flex-direction:column;gap:5px;margin-right:auto}
+.cv-service-price-compare span{font:11px var(--mono);color:#74796e}
+.cv-service-price-compare strong{font:700 34px var(--display);letter-spacing:-.05em;color:#171a16}
+.cv-service-price-compare b{font:600 12px var(--mono);color:#5c7132}
+@media(max-width:760px){
+ .cv-value-stack{padding:19px 16px}
+ .cv-value-row{font-size:12px;gap:12px}
+ .cv-value-row small{display:block;margin-top:2px}
+ .cv-value-total strong{font-size:32px}
+ .cv-service-price{gap:16px}
+ .cv-service-price-compare{width:100%}
+}
